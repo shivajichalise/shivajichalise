@@ -1,1 +1,1 @@
-I build and maintain web applications, backend systems, and APIs, primarily using PHP/Laravel and React.
+Building software that works today and is ready for what comes next.
